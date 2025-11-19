@@ -1,0 +1,2 @@
+# MysteryIdle
+Pokemon Mystery Idler
